@@ -1,0 +1,2 @@
+[BeagleWire Info](https://github.com/BeagleWire/BeagleWire/wiki/BeagleWire---FPGA-development-cape-for-the-BeagleBone)
+[BeagleWire Starting Guide](https://github.com/BeagleWire/BeagleWire/wiki/Getting-BBB-Ready-for-BeagleWire)
