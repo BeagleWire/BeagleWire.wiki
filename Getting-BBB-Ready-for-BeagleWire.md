@@ -1,5 +1,3 @@
-# Getting BBB Ready for BeagleWire
-
 ## BeagleWire:
 
 <p align="center">
