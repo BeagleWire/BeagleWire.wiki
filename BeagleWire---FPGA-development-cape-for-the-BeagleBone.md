@@ -1,10 +1,8 @@
-# BeagleWire - FPGA development cape for the BeagleBone
-
 - The BeagleWire is an FPGA development platform that has been designed for use with BeagleBone boards. BeagleWire is a cape on which there is an FPGA device - Lattice iCE40HX.
 - The Lattice iCE40 is a family of FPGAs with a minimalistic architecture and very regular structure, designed for low-cost, high-volume consumer and system applications. 
 - The significance of FPGAs is continuously increasing, as they are more and more often used to support ARM processors. BeagleWire does not require external tools (JTAG) and the whole software is Open Source.
-- iCE40 is an energy saving device, allowing to work with small batteries. FPGA cape allows easy and low cost start for beginners who would like to take their first steps in working with FPGAs. 
-- The developed software will be an easy and, at the same time, efficient tool for communication with FPGA. At this point FPGA will be able to meet the requirements of even more advanced applications. 
+- iCE40 is an energy-saving device, allowing it to work with small batteries. FPGA cape allows an easy and low-cost start for beginners who would like to take their first steps in working with FPGAs. 
+- The developed software will be an easy and, at the same time, efficient tool for communication with FPGA. At this point, FPGA will be able to meet the requirements of even more advanced applications. 
 - The BeagleWire creates a powerful and versatile digital cape for users to create their imaginative digital designs.
 
 ## Table of Contents
